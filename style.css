@@ -1,0 +1,210 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: #f0f2f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 10px;
+}
+
+.form-title-top,
+.form-title-bottom{
+  background: #c4d3ff;
+  color: #3f3c9b;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 15px 50px;
+  border-radius: 5px;
+  margin: 10px 0 20px;
+  width: 650px;
+  text-align: center;
+  box-shadow: 1px 1px 8px rgba(0,0,0,0.05);
+}
+
+.form-title-bottom {
+  background: #eaf8f4;
+  color: #178765;
+}
+
+.registration-form {
+  background: #fcedf7;
+  padding: 25px 40px 40px;
+  border-radius: 8px;
+  max-width: 650px;
+  box-shadow: 1px 1px 14px rgba(0,0,0,0.1);
+}
+
+.form-header {
+  background: linear-gradient(90deg, #8a3df2 0%, #fa4399 100%);
+  color: white;
+  font-weight: 700;
+  font-size: 20px;
+  padding: 15px 10px;
+  text-align: center;
+  border-radius: 8px 8px 0 0;
+  margin: -25px -40px 25px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row.dob-row {
+  gap: 10px;
+  align-items: center;
+}
+
+.form-row.dob-row label {
+  flex: 1 1 100px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.form-row.dob-row select {
+  flex: 1;
+  padding: 4px 8px;
+  font-size: 13px;
+}
+
+label {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  margin-top: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 14px;
+  outline: blueviolet;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+  border-color: #8a3df2;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.gender-row label,
+.hobbies-row label,
+.courses-row label {
+  font-weight: 400;
+  font-size: 14px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+.hobbies-row label{
+    margin-top: 20px;
+}
+
+.address-group {
+  flex: 1 1 100%;
+  
+}
+
+.qualification-section {
+  margin-bottom: 20px;
+  font-size: 12px;
+}
+
+.qualification-section label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.qualification-section table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(138, 61, 242, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.qualification-section th,
+.qualification-section td {
+  text-align: center;
+  padding: 8px 7px;
+  border: 1px solid #f0e6f3;
+  font-weight: 500;
+  color: #333;
+}
+
+.qualification-section th {
+  font-weight: 700;
+  font-size: 11px;
+  color: #999;
+}
+
+.qualification-section input[type="text"] {
+  width: 100%;
+  padding: 3px 6px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.qualification-section tbody tr:nth-child(odd) {
+  background: #faf7fc;
+}
+
+.buttons-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.btn-reset {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 7px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #444;
+}
+
+.btn-submit {
+  background: linear-gradient(90deg, #8a3df2 0%, #fa4399 100%);
+  border: none;
+  color: white;
+  padding: 7px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background 0.3s ease;
+}
+
+
+
